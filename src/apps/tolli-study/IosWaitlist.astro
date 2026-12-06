@@ -1,0 +1,254 @@
+---
+// Landing de waitlist para Tolli Estudio en iPhone (validacion de demanda + TestFlight).
+// Envia los correos a Buttondown (mazestudio.apps) con tags por idioma y por parametro de URL (?angle= / ?utm_campaign=).
+import Base from '../../layouts/Base.astro';
+import Face from '../tolli/Face.astro';
+import { appPath, type App, type Lang } from '../../data/apps';
+
+interface Props { app: App; lang: Lang }
+const { app, lang } = Astro.props;
+const es = lang === 'es';
+const other: Lang = es ? 'en' : 'es';
+const action = 'https://buttondown.com/api/emails/embed-subscribe/mazestudio.apps';
+
+const c = es ? {
+  title: 'Tolli Estudio para iPhone: flashcards sin suscripción',
+  description: 'Flashcards con repetición espaciada (FSRS), temporizador pomodoro y tarjetas hechas con tu propia IA para iPhone. Gratis para empezar, $4.99 un solo pago por Pro.',
+  badge: 'Tolli Estudio · iPhone',
+  face: 'Tolli, una campanita coral con cara sonriente.',
+  h1: 'Flashcards con repetición espaciada para iPhone, sin suscripción.',
+  lead: 'Convierte tus apuntes en tarjetas con tu propia IA, repásalas en las pausas del pomodoro y deja que FSRS te muestre cada una antes de que la olvides. Gratis para empezar, $4.99 un solo pago por Pro.',
+  emailLabel: 'Tu correo electrónico',
+  emailPlaceholder: 'tu@correo.com',
+  cta: 'Entrar a la lista de iOS',
+  note: 'Te escribo cuando abra la beta en TestFlight. Un solo correo, sin spam.',
+  demoTitle: 'Pruébalo aquí',
+  demoHint: 'Responde de memoria antes de destapar la respuesta.',
+  pause: 'Pausa · pregunta',
+  of: 'de',
+  show: 'Ver respuesta',
+  grades: [['No', '1 min'], ['Costó', '6 min'], ['Sí', '1 día'], ['Fácil', '4 días']],
+  cards: [
+    ['¿Qué parte de la neurona recibe las señales?', 'Las dendritas.'],
+    ['¿Qué protege la médula espinal?', 'La columna vertebral.'],
+    ['¿Qué acelera los impulsos nerviosos?', 'La mielina.'],
+  ],
+  done: 'Listo. Así se sienten las pausas cortas de repaso.',
+  again: 'Otra vez',
+  whyTitle: 'Por qué existe Tolli Estudio',
+  points: [
+    ['Usa la IA que ya tienes', 'Pasa tus apuntes, un PDF o una foto del pizarrón a ChatGPT o Claude y pega las tarjetas en Tolli. Sin pagar otra suscripción de IA.'],
+    ['Repetición espaciada con FSRS', 'Cada tarjeta vuelve antes de que la olvides. Si pones fecha de examen, reparte las nuevas para terminar una semana antes.'],
+    ['Gratis para empezar. $4.99 una sola vez por Pro.', 'Una materia completa es gratis con tarjetas ilimitadas. Pro desbloquea materias sin límite, tarjetas con imagen y sincronización con un solo pago.'],
+  ],
+  bottomTitle: '¿Quieres probarla primero en iPhone?',
+  bottomBody: 'Deja tu correo y te mando la invitación a TestFlight en cuanto abra la beta. Los primeros testers reciben Pro gratis.',
+  androidPrefix: '¿Usas Android?',
+  androidLink: 'Ver Tolli Estudio para Android',
+} : {
+  title: 'Tolli Study for iPhone: spaced repetition flashcards, no subscription',
+  description: 'FSRS spaced repetition flashcards, a pomodoro timer, and cards made with your own AI for iPhone. Free to start, $4.99 once for Pro.',
+  badge: 'Tolli Study · iPhone',
+  face: 'Tolli, a little coral bell with a smiling face.',
+  h1: 'Spaced repetition flashcards for iPhone, without a subscription.',
+  lead: 'Turn your notes into cards with your own AI, review them in pomodoro breaks, and let FSRS schedule each card before you forget it. Free to start, $4.99 once for Pro.',
+  emailLabel: 'Your email address',
+  emailPlaceholder: 'you@example.com',
+  cta: 'Join the iOS waitlist',
+  note: "I'll email you when the TestFlight beta opens. One email, no spam.",
+  demoTitle: 'Try a quick review',
+  demoHint: 'Answer in your head first, then reveal the answer.',
+  pause: 'Break · question',
+  of: 'of',
+  show: 'Show answer',
+  grades: [['Again', '1 min'], ['Hard', '6 min'], ['Good', '1 day'], ['Easy', '4 days']],
+  cards: [
+    ['Which part of a neuron receives signals?', 'The dendrites.'],
+    ['What protects the spinal cord?', 'The spine.'],
+    ['What speeds up nerve impulses?', 'Myelin.'],
+  ],
+  done: 'Done. Short review breaks keep cards fresh without marathon sessions.',
+  again: 'Try again',
+  whyTitle: 'Why Tolli Study',
+  points: [
+    ['Use the AI you already have', 'Send your notes, PDFs or whiteboard photos to ChatGPT or Claude, paste the cards in, and check them before saving. No extra AI subscription.'],
+    ['FSRS spaced repetition', 'Open-source scheduling brings each card back before you forget it. Set an exam date to finish new cards a week early.'],
+    ['Free to start. $4.99 once for Pro.', 'One active subject is free with unlimited cards. Pro unlocks unlimited subjects, image occlusion cards, and sync with a single payment.'],
+  ],
+  bottomTitle: 'Want early access on iPhone?',
+  bottomBody: "Leave your email and I'll send a TestFlight invite when the beta opens. Early testers get Pro free.",
+  androidPrefix: 'On Android?',
+  androidLink: 'See Tolli Study for Android',
+};
+
+const data = JSON.stringify({ cards: c.cards, pause: c.pause, of: c.of });
+---
+<Base title={c.title} description={c.description} lang={lang} altPath={appPath(app, other, 'ios')} app={app}>
+
+  <section class="hero">
+    <div class="copy">
+      <p class="pill">{c.badge}</p>
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      <form class="signup" action={action} method="post" data-waitlist>
+        <input type="hidden" name="embed" value="1" />
+        <input type="hidden" name="tag" value="tolli-study-ios" />
+        <input type="hidden" name="tag" value={lang} />
+        <label class="sr-only" for="bd-email-top">{c.emailLabel}</label>
+        <input id="bd-email-top" type="email" name="email" placeholder={c.emailPlaceholder} autocomplete="email" required />
+        <button type="submit" class="btn primary">{c.cta}</button>
+      </form>
+      <p class="reassure">{c.note}</p>
+    </div>
+    <div class="hero-face" role="img" aria-label={c.face}><Face mood="happy" size={240} fill="#EE7A5C" /></div>
+  </section>
+
+  <section class="demo" aria-labelledby="demo-title">
+    <div class="demo-copy">
+      <h2 id="demo-title" class="eyebrow">{c.demoTitle}</h2>
+      <p>{c.demoHint}</p>
+    </div>
+    <div class="notif" data-demo={data} aria-live="polite">
+      <p class="notif-head"><span class="dot" aria-hidden="true"></span><span data-head>{c.pause} 1 {c.of} 3</span></p>
+      <p class="q" data-q>{c.cards[0][0]}</p>
+      <p class="a" data-a hidden>{c.cards[0][1]}</p>
+      <button type="button" class="reveal" data-reveal>{c.show}</button>
+      <div class="grades" data-grades hidden>
+        {c.grades.map(([g, t], i) => (
+          <button type="button" class:list={[{ strong: i === 2 }]} data-grade><strong>{g}</strong><span>{t}</span></button>
+        ))}
+      </div>
+      <div class="done" data-done hidden>
+        <p>{c.done}</p>
+        <button type="button" class="reveal" data-restart>{c.again}</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="points" aria-labelledby="why-title">
+    <h2 id="why-title" class="section-title">{c.whyTitle}</h2>
+    <div class="grid">
+      {c.points.map(([h, p]) => <article><h3>{h}</h3><p>{p}</p></article>)}
+    </div>
+  </section>
+
+  <section class="cta-box" aria-labelledby="bottom-cta-title">
+    <h2 id="bottom-cta-title">{c.bottomTitle}</h2>
+    <p>{c.bottomBody}</p>
+    <form class="signup" action={action} method="post" data-waitlist>
+      <input type="hidden" name="embed" value="1" />
+      <input type="hidden" name="tag" value="tolli-study-ios" />
+      <input type="hidden" name="tag" value={lang} />
+      <label class="sr-only" for="bd-email-bottom">{c.emailLabel}</label>
+      <input id="bd-email-bottom" type="email" name="email" placeholder={c.emailPlaceholder} autocomplete="email" required />
+      <button type="submit" class="btn primary">{c.cta}</button>
+    </form>
+  </section>
+
+  <p class="android-note">
+    {c.androidPrefix} <a href={appPath(app, lang)}>{c.androidLink}</a>
+  </p>
+
+</Base>
+
+<script>
+  // Demo interactiva de tarjeta.
+  const box = document.querySelector<HTMLElement>('[data-demo]')!;
+  const { cards, pause, of } = JSON.parse(box.dataset.demo!) as { cards: [string, string][]; pause: string; of: string };
+  const $ = (s: string) => box.querySelector<HTMLElement>(s)!;
+  let i = 0;
+  const show = () => {
+    const done = i >= cards.length;
+    $('[data-done]').hidden = !done;
+    $('[data-q]').hidden = done;
+    $('[data-a]').hidden = true;
+    $('[data-grades]').hidden = true;
+    $('[data-reveal]').hidden = done;
+    if (done) return;
+    $('[data-head]').textContent = `${pause} ${i + 1} ${of} ${cards.length}`;
+    $('[data-q]').textContent = cards[i][0];
+    $('[data-a]').textContent = cards[i][1];
+  };
+  $('[data-reveal]').addEventListener('click', () => {
+    $('[data-a]').hidden = false;
+    $('[data-grades]').hidden = false;
+    $('[data-reveal]').hidden = true;
+  });
+  box.querySelectorAll('[data-grade]').forEach((b) => b.addEventListener('click', () => { i++; show(); }));
+  $('[data-restart]').addEventListener('click', () => { i = 0; show(); });
+
+  // Si la visita viene de un anuncio con ?angle= o ?utm_campaign=, lo mandamos como tag a Buttondown.
+  const params = new URLSearchParams(window.location.search);
+  const rawTag = params.get('angle') || params.get('utm_campaign') || params.get('src');
+  if (rawTag) {
+    const clean = rawTag.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+    if (clean) {
+      document.querySelectorAll<HTMLFormElement>('[data-waitlist]').forEach((form) => {
+        const input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = 'tag';
+        input.value = clean;
+        form.appendChild(input);
+      });
+    }
+  }
+</script>
+
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .85fr); gap: 32px; align-items: center; padding-block: 24px 56px; }
+  .pill { display: inline-block; margin: 0 0 16px; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--ink); background: var(--surface); font: 700 14px/1 var(--display); }
+  h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.02; font-weight: 700; }
+  .lead { font-size: 20px; margin: 18px 0 26px; }
+  .signup { display: flex; flex-wrap: wrap; gap: 10px; max-width: 540px; }
+  .signup input[type="email"] { flex: 1 1 240px; min-height: 54px; padding: 0 18px; border-radius: 999px; border: 3px solid var(--ink); background: var(--surface); color: var(--ink); font: 500 17px/1 var(--body); }
+  .signup input[type="email"]:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 24px; border-radius: 999px; border: 3px solid var(--ink); background: var(--surface); font: 700 17px/1 var(--display); cursor: pointer; transition: transform 240ms cubic-bezier(.34,1.56,.64,1); }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: scale(.96); }
+  .btn.primary { background: var(--accent); color: var(--on-accent); box-shadow: 0 5px 0 var(--ink); }
+  .reassure { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+  .hero-face { justify-self: center; }
+  .hero-face :global(svg) { max-width: 100%; height: auto; }
+
+  .demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 16px; align-items: center; }
+  .eyebrow { font: 600 14px/1.3 var(--body); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  .demo-copy p { font-size: 18px; margin: 8px 0 0; }
+  .notif [hidden] { display: none; }
+  .notif { background: var(--surface); border: 3px solid var(--ink); border-radius: 28px; padding: 22px; min-width: 0; border-left: 14px solid var(--accent); }
+  .notif-head { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; color: var(--muted); font-weight: 600; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid var(--ink); }
+  .q { font: 600 24px/1.25 var(--display); margin: 12px 0 0; }
+  .a { font: 700 26px/1.2 var(--display); color: var(--ink); background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 12px; padding: 6px 10px; display: inline-block; margin: 12px 0 0; }
+  .reveal { margin-top: 18px; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 3px solid var(--ink); background: var(--accent); color: var(--on-accent); font: 700 17px/1 var(--display); cursor: pointer; box-shadow: 0 4px 0 var(--ink); }
+  .reveal:active { transform: scale(.96); }
+  .grades { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+  .grades button { min-height: 64px; border-radius: 18px; border: 2.5px solid var(--ink); background: var(--bg); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; transition: transform 240ms cubic-bezier(.34,1.56,.64,1); }
+  .grades button.strong { background: var(--accent); color: var(--on-accent); }
+  .grades button:active { transform: scale(.94); }
+  .grades strong { font: 700 17px/1 var(--display); }
+  .grades span { font-size: 13px; }
+  .done p { font-size: 18px; margin: 12px 0 0; }
+
+  .section-title { font-size: clamp(30px, 4vw, 44px); margin: 72px 0 20px; }
+  .points .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .points article { background: var(--surface); border: 3px solid var(--ink); border-radius: 24px; padding: 22px; min-width: 0; }
+  .points h3 { font-size: 22px; line-height: 1.2; }
+  .points p { margin: 8px 0 0; font-size: 16px; }
+
+  .cta-box { margin-top: 72px; background: var(--ink); color: var(--bg); border-radius: 28px; padding: clamp(24px, 4vw, 40px); }
+  .cta-box h2 { font-size: clamp(28px, 3.6vw, 40px); }
+  .cta-box p { margin: 10px 0 22px; font-size: 18px; }
+  .cta-box .signup input[type="email"] { border-color: var(--bg); }
+  .cta-box .btn.primary { border-color: var(--bg); box-shadow: 0 5px 0 color-mix(in srgb, var(--bg) 35%, transparent); }
+
+  .android-note { margin-top: 32px; font-size: 16px; color: var(--muted); }
+  .android-note a { color: var(--ink); font-weight: 700; }
+
+  @media (max-width: 760px) {
+    .hero, .demo { grid-template-columns: 1fr; }
+    .hero-face { order: -1; }
+    .hero-face :global(svg) { width: 170px; }
+    .grades { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .signup button { width: 100%; }
+  }
+</style>

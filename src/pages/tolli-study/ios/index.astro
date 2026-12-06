@@ -1,0 +1,7 @@
+---
+import IosWaitlist from '../../../apps/tolli-study/IosWaitlist.astro';
+import { apps } from '../../../data/apps';
+
+const app = apps.find((a) => a.slug === 'tolli-study')!;
+---
+<IosWaitlist app={app} lang="en" />

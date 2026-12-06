@@ -59,8 +59,11 @@ const c = es ? {
     ['¿Qué pasa con mis apuntes?', 'Se los mandas tú a tu IA. Yo no tengo servidor: solo leo el texto que pegas y guardo las tarjetas en tu teléfono.'],
     ['¿Funcionas sin internet?', 'Sí, para estudiar y repasar. Solo hace falta internet para hablar con tu IA.'],
     ['¿Puedo probarte antes?', 'Sí. Busco estudiantes para la prueba en Google Play. Escribe a hola@mazestudio.app.'],
-    ['¿Estás en iPhone?', 'Por ahora solo en Android. Si me quieres en iPhone, escribe a hola@mazestudio.app.'],
   ],
+  iosFaqQ: '¿Estás en iPhone?',
+  iosFaqA: 'Por ahora solo en Android. Puedes apuntarte a la ',
+  iosFaqLink: 'lista de espera de iOS',
+  iosFaqEnd: ' para enterarte cuando abra la beta en TestFlight.',
   privacy: 'Sin cuenta y sin anuncios. Tus tarjetas se quedan en tu teléfono.',
   privacyLink: 'Política de privacidad',
 } : {
@@ -111,8 +114,11 @@ const c = es ? {
     ['What happens to my notes?', "You send them to your AI yourself. I have no server: I only read the text you paste and keep the cards on your phone."],
     ['Do you work offline?', 'Yes, for studying and reviewing. You only need the internet to talk to your AI.'],
     ['Can I try you early?', "Yes. I'm looking for students for the Google Play test. Write to hola@mazestudio.app."],
-    ['Are you on iPhone?', 'Only on Android for now. If you want me on iPhone, write to hola@mazestudio.app.'],
   ],
+  iosFaqQ: 'Are you on iPhone?',
+  iosFaqA: 'Only on Android for now. Join the ',
+  iosFaqLink: 'iOS waitlist',
+  iosFaqEnd: ' to get an invite when the TestFlight beta opens.',
   privacy: 'No account and no ads. Your cards stay on your phone.',
   privacyLink: 'Privacy policy',
 };
@@ -198,6 +204,10 @@ const data = JSON.stringify({ cards: c.cards, pause: c.pause, of: c.of });
     {c.faq.map(([q, a]) => (
       <details><summary>{q}</summary><p>{a}</p></details>
     ))}
+    <details>
+      <summary>{c.iosFaqQ}</summary>
+      <p>{c.iosFaqA}<a href={appPath(app, lang, 'ios')}>{c.iosFaqLink}</a>{c.iosFaqEnd}</p>
+    </details>
   </section>
 
   <AppPosts app={app} lang={lang} />
