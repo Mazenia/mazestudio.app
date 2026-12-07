@@ -180,18 +180,28 @@ const data = JSON.stringify({ cards: c.cards, pause: c.pause, of: c.of });
   // Si la visita viene de un anuncio con ?angle= o ?utm_campaign=, lo mandamos como tag a Buttondown.
   const params = new URLSearchParams(window.location.search);
   const rawTag = params.get('angle') || params.get('utm_campaign') || params.get('src');
-  if (rawTag) {
-    const clean = rawTag.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+  const clean = rawTag ? rawTag.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) : '';
+  document.querySelectorAll<HTMLFormElement>('[data-waitlist]').forEach((form) => {
     if (clean) {
-      document.querySelectorAll<HTMLFormElement>('[data-waitlist]').forEach((form) => {
-        const input = document.createElement('input');
-        input.type = 'hidden';
-        input.name = 'tag';
-        input.value = clean;
-        form.appendChild(input);
-      });
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = 'tag';
+      input.value = clean;
+      form.appendChild(input);
     }
-  }
+    // Dispara la conversion de Google Ads al enviar el correo (via beacon para no perderla al salir a Buttondown).
+    form.addEventListener('submit', () => {
+      const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          send_to: 'AW-18142435358/A-NGCK-q5MYdEJ6w_spD',
+          value: 1.0,
+          currency: 'USD',
+          transport_type: 'beacon',
+        });
+      }
+    });
+  });
 </script>
 
 <style>
