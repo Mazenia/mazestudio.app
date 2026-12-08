@@ -38,4 +38,4 @@ Si esta política cambia, la fecha de arriba cambia también. Si alguna vez Toll
 
 ## Contacto
 
-Maze Studio · [hola@mazestudio.app](mailto:hola@mazestudio.app)
+Maze Studio · [hello@mazestudio.app](mailto:hello@mazestudio.app)

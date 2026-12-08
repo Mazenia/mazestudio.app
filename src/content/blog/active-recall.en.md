@@ -60,4 +60,4 @@ Active recall works best spread over several days: you try today, again in a cou
 
 Each card comes back on a schedule from FSRS, an open-source spaced repetition algorithm that works out when you're about to forget it. The AI you already use makes the cards from your notes, a PDF or a photo of the whiteboard, and you check them before adding them.
 
-Tolli Study is in a closed test on Google Play. If you'd like to join, write to hola@mazestudio.app. It's free for one full subject, with no account and no ads.
+Tolli Study is in a closed test on Google Play. If you'd like to join, write to hello@mazestudio.app. It's free for one full subject, with no account and no ads.

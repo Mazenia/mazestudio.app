@@ -56,4 +56,4 @@ Cada cartão volta segundo o FSRS, um algoritmo de repetição espaçada de cód
 
 Para os blocos de estudo entre uma pausa e outra, há mais ideias em [como se concentrar para estudar](/pt/blog/como-se-concentrar-para-estudar/).
 
-O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hola@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.
+O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hello@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.

@@ -67,4 +67,4 @@ O Tolli Estudo é um app para Android com flashcards e timer pomodoro. Ele usa o
 
 Se você coloca a data da prova, o Tolli distribui os cartões novos para que você tenha visto todos uma semana antes. Para um plano completo até esse dia, veja [como estudar para prova](/pt/blog/como-estudar-para-prova/).
 
-O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hola@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.
+O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hello@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.

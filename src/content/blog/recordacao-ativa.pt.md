@@ -60,4 +60,4 @@ O Tolli Estudo é um app para Android que junta um timer pomodoro e flashcards. 
 
 Cada cartão volta segundo o FSRS, um algoritmo de repetição espaçada de código aberto que calcula quando você está quase esquecendo. A IA que você já usa monta os cartões a partir das suas anotações, de um PDF ou de uma foto do quadro, e você confere antes de adicionar.
 
-O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hola@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.
+O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hello@mazestudio.app. É grátis para uma matéria completa, sem conta e sem anúncios.

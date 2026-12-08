@@ -63,4 +63,4 @@ Son las horas que pasarías releyendo, y llegas al examen habiendo sacado cada r
 
 Las tarjetas las arma la IA que ya usas: eliges las fotos o el PDF de tus apuntes en Tolli, tocas tu IA y pegas la respuesta. Si pones la fecha del examen, Tolli reparte las nuevas para que las hayas visto todas una semana antes.
 
-Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hola@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.
+Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hello@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.

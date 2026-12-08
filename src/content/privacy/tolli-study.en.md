@@ -53,4 +53,4 @@ If this policy changes, the date above changes too. If Tolli Study ever started 
 
 ## Contact
 
-Maze Studio · [hola@mazestudio.app](mailto:hola@mazestudio.app)
+Maze Studio · [hello@mazestudio.app](mailto:hello@mazestudio.app)

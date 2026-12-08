@@ -61,4 +61,4 @@ Haz una pasada rápida por todas tus preguntas y duerme. Si estudias hasta las c
 
 La víspera, Tolli te pregunta: "Mañana es el examen. ¿Repasas todo una vez?". Las tarjetas las arma la IA que ya usas: eliges las fotos o el PDF de tus apuntes en Tolli, tocas tu IA y pegas la respuesta. Para las horas de estudio entre pausas, tienes más ideas en [cómo concentrarse para estudiar](/es/blog/como-concentrarse-para-estudiar/).
 
-Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hola@mazestudio.app. Es gratis para una materia completa, con su fecha de examen, sin cuenta y sin anuncios.
+Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hello@mazestudio.app. Es gratis para una materia completa, con su fecha de examen, sin cuenta y sin anuncios.

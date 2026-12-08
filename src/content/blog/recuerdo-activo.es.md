@@ -60,4 +60,4 @@ El recuerdo activo rinde más repartido en varios días: lo intentas hoy, otra v
 
 Cada tarjeta vuelve según FSRS, un algoritmo de repetición espaciada de código abierto que calcula cuándo estás por olvidarla. La IA que ya usas arma las tarjetas a partir de tus apuntes, un PDF o una foto del pizarrón, y tú las revisas antes de agregarlas.
 
-Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hola@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.
+Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hello@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.

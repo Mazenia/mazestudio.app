@@ -61,4 +61,4 @@ Do a quick pass through all your questions and go to sleep. If you study until f
 
 The day before, Tolli asks you: "The exam is tomorrow. Review everything once?". The AI you already use makes the cards: you pick the photos or the PDF of your notes in Tolli, tap your AI and paste the reply. For the study blocks between breaks, you'll find more ideas in [how to focus while studying](/blog/how-to-focus-while-studying/).
 
-Tolli Study is in a closed test on Google Play. If you'd like to join, write to hola@mazestudio.app. It's free for one full subject, with its exam date, no account and no ads.
+Tolli Study is in a closed test on Google Play. If you'd like to join, write to hello@mazestudio.app. It's free for one full subject, with its exam date, no account and no ads.

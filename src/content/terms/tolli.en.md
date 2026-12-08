@@ -42,4 +42,4 @@ If these terms change, the date above changes too. If the change is important, w
 
 ## Contact
 
-Maze Studio · [hola@mazestudio.app](mailto:hola@mazestudio.app)
+Maze Studio · [hello@mazestudio.app](mailto:hello@mazestudio.app)

@@ -61,4 +61,4 @@ O Tolli Estudo é um app para Android que junta o pomodoro e os flashcards. Voc�
 
 Na véspera, o Tolli pergunta: "A prova é amanhã. Revisar tudo uma vez?". A IA que você já usa monta os cartões: você escolhe as fotos ou o PDF das suas anotações no Tolli, toca na sua IA e cola a resposta. Para os blocos de estudo entre uma pausa e outra, há mais ideias em [como se concentrar para estudar](/pt/blog/como-se-concentrar-para-estudar/).
 
-O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hola@mazestudio.app. É grátis para uma matéria completa, com a data da prova, sem conta e sem anúncios.
+O Tolli Estudo está em teste fechado no Google Play. Se quiser participar, escreva para hello@mazestudio.app. É grátis para uma matéria completa, com a data da prova, sem conta e sem anúncios.

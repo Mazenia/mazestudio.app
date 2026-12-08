@@ -67,4 +67,4 @@ La investigación sobre sueño y memoria apunta en la misma dirección que el sa
 
 Si pones la fecha del examen, Tolli reparte las tarjetas nuevas para que las hayas visto todas una semana antes. Para un plan completo hasta ese día, mira [cómo estudiar para un examen](/es/blog/como-estudiar-para-un-examen/).
 
-Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hola@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.
+Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hello@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.

@@ -38,4 +38,4 @@ If this policy changes, the date above changes too. If Tolli ever started collec
 
 ## Contact
 
-Maze Studio · [hola@mazestudio.app](mailto:hola@mazestudio.app)
+Maze Studio · [hello@mazestudio.app](mailto:hello@mazestudio.app)

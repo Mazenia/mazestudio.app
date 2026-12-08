@@ -67,4 +67,4 @@ Research on sleep and memory points the same way as the bump at 24 hours: a nigh
 
 If you set your exam date, Tolli spreads the new cards out so you've seen them all a week before. For a full plan until that day, see [how to study for an exam](/blog/how-to-study-for-an-exam/).
 
-Tolli Study is in a closed test on Google Play. If you'd like to join, write to hola@mazestudio.app. It's free for one full subject, with no account and no ads.
+Tolli Study is in a closed test on Google Play. If you'd like to join, write to hello@mazestudio.app. It's free for one full subject, with no account and no ads.

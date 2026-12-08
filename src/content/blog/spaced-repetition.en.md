@@ -56,4 +56,4 @@ Each card comes back on a schedule from FSRS, an open-source spaced repetition a
 
 For the study blocks between breaks, you'll find more ideas in [how to focus while studying](/blog/how-to-focus-while-studying/).
 
-Tolli Study is in a closed test on Google Play. If you'd like to join, write to hola@mazestudio.app. It's free for one full subject, with no account and no ads.
+Tolli Study is in a closed test on Google Play. If you'd like to join, write to hello@mazestudio.app. It's free for one full subject, with no account and no ads.

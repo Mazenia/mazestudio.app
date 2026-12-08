@@ -116,7 +116,7 @@ const withTerms = new Set((await getCollection('terms')).map((e) => e.id.split('
       <a class="brand" href={home}>Maze Studio</a>
       <nav>
         <a href={lang === 'en' ? '/blog/' : `/${lang}/blog/`}>Blog</a>
-        <a href="mailto:hola@mazestudio.app">hola@mazestudio.app</a>
+        <a href="mailto:hello@mazestudio.app">hello@mazestudio.app</a>
         {others.map(([l, p]) => <a class="lang" href={withSlash(p)} hreflang={langTag[l]} lang={langTag[l]}>{langName[l]}</a>)}
       </nav>
     </header>

@@ -56,4 +56,4 @@ Cada tarjeta vuelve según FSRS, un algoritmo de repetición espaciada de códig
 
 Para los bloques de estudio entre pausa y pausa, tienes más ideas en [cómo concentrarse para estudiar](/es/blog/como-concentrarse-para-estudiar/).
 
-Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hola@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.
+Tolli Estudio está en prueba cerrada en Google Play. Si quieres entrar, escribe a hello@mazestudio.app. Es gratis para una materia completa, sin cuenta y sin anuncios.

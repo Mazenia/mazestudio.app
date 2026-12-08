@@ -20,7 +20,7 @@ const t = {
     join: 'Entre no teste', subject: 'Quero testar', testNote: 'Está em teste fechado no Google Play. Escreva para a gente e mandamos o convite.' },
 }[lang];
 // Mientras la app esta en prueba cerrada, el boton abre un correo para pedir la invitacion.
-const testHref = app?.testSignup ? `mailto:hola@mazestudio.app?subject=${encodeURIComponent(`${t.subject} ${appName(app, lang)}`)}` : undefined;
+const testHref = app?.testSignup ? `mailto:hello@mazestudio.app?subject=${encodeURIComponent(`${t.subject} ${appName(app, lang)}`)}` : undefined;
 // La imagen para compartir: la de la app del post, o la del estudio, en el idioma del post.
 const ogLang = lang === 'es' ? 'es' : 'en';
 const ogImage = app?.og?.[ogLang] ?? (ogLang === 'es' ? '/img/og-studio-es.png' : '/img/og-studio.png');

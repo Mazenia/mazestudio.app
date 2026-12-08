@@ -63,4 +63,4 @@ It's the same hours you'd spend rereading, and you get to the exam having pulled
 
 The AI you already use makes the cards: you pick the photos or the PDF of your notes in Tolli, tap your AI and paste the reply. If you set your exam date, Tolli spreads out the new cards so you've seen them all a week before.
 
-Tolli Study is in a closed test on Google Play. If you'd like to join, write to hola@mazestudio.app. It's free for one full subject, with no account and no ads.
+Tolli Study is in a closed test on Google Play. If you'd like to join, write to hello@mazestudio.app. It's free for one full subject, with no account and no ads.
