@@ -92,7 +92,7 @@ export const apps: App[] = [
   },
   {
     slug: 'paperpin',
-    name: 'PaperPin',
+    name: 'paperpin',
     status: 'soon',
     platforms: 'iPhone',
     icon: '/img/paperpin-icon.png',

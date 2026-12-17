@@ -6,6 +6,6 @@
     <circle fill="#E87A5D" cx="128" cy="52" r="24"/>
   </g>
   <g id="wordmark">
-    <text x="210" y="294" text-anchor="middle" fill="#382D24" font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Quicksand', system-ui, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5">PaperPin</text>
+    <text x="210" y="294" text-anchor="middle" fill="#382D24" font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Quicksand', system-ui, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5">paperpin</text>
   </g>
 </svg>
