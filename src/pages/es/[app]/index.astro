@@ -4,10 +4,11 @@
 import { appsWithPage } from '../../../data/apps';
 import TolliPage from '../../../apps/tolli/Page.astro';
 import TolliStudyPage from '../../../apps/tolli-study/Page.astro';
+import PaperPinPage from '../../../apps/paperpin/Page.astro';
 export function getStaticPaths() {
   return appsWithPage.map((app) => ({ params: { app: app.slug }, props: { app } }));
 }
-const pages = { tolli: TolliPage, 'tolli-study': TolliStudyPage } as const;
+const pages = { tolli: TolliPage, 'tolli-study': TolliStudyPage, paperpin: PaperPinPage } as const;
 const { app } = Astro.props;
 const Page = pages[app.slug as keyof typeof pages];
 ---

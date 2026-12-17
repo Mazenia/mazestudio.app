@@ -91,6 +91,25 @@ export const apps: App[] = [
     hover: { bg: '#2B1C3D', ink: '#FFE88A' },
   },
   {
+    slug: 'paperpin',
+    name: 'PaperPin',
+    status: 'soon',
+    platforms: 'iPhone',
+    icon: '/img/paperpin-icon.png',
+    appStoreUrl: 'https://apps.apple.com/app/id6848315610',
+    tagline: {
+      en: 'Cute Japanese stationery widgets for your iPhone Home Screen.',
+      es: 'Widgets de papelería cozy para la pantalla de inicio de tu iPhone.',
+      pt: 'Widgets de papelaria fofos para a tela inicial do seu iPhone.',
+    },
+    theme: {
+      bg: '#FDF9F1', surface: '#FFFFFF', ink: '#382D24', muted: '#6E5E50', accent: '#E87A5D', onAccent: '#FFFFFF',
+      display: "'Fredoka', 'DM Sans', system-ui, sans-serif", body: "'DM Sans', system-ui, sans-serif",
+    },
+    hover: { bg: '#F6D265', ink: '#382D24' },
+    nameFont: "'Fredoka', sans-serif",
+  },
+  {
     slug: 'tolli-study',
     name: 'Tolli Study',
     localName: { es: 'Tolli Estudio', pt: 'Tolli Estudo' },

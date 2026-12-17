@@ -1,0 +1,27 @@
+<svg fill="#382d24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title"><title>PaperPin logo</title>
+  <title id="title">PaperPin logo</title>
+  <g id="symbol">
+    <!-- Warm Golden Butter sticky note with concentric 36-unit pin cutout and 45-degree fold recess -->
+    <path fill="#382d24" d="M 60 52
+             H 92
+             A 36 36 0 0 0 164 52
+             H 196
+             A 28 28 0 0 1 224 80
+             V 160
+             H 176
+             A 24 24 0 0 0 152 184
+             V 232
+             H 60
+             A 28 28 0 0 1 32 204
+             V 80
+             A 28 28 0 0 1 60 52 Z"/>
+    <!-- Warm Amber Honey folded corner flap (exact 45-degree diagonal, 12-unit crease gap) -->
+    <path fill="#382d24" d="M 164 232
+             V 184
+             A 12 12 0 0 1 176 172
+             H 224
+             Z"/>
+    <!-- Coral Terracotta pushpin head centered at (128, 52), concentric 12-unit gap -->
+    <circle fill="#382d24" cx="128" cy="52" r="24"/>
+  </g>
+</svg>

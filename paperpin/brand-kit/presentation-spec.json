@@ -1,0 +1,45 @@
+{
+  "brand": "PaperPin",
+  "tagline": "Cute stationery widgets for your Home Screen",
+  "brief": "A cozy Japanese stationery and scrapbook widget maker for iPhone: die-cut photo stickers, Polaroid photo shuffles, washi tapes, sticky notes, calendars, checklists, and daily steps.",
+  "adjectives": [
+    "warm",
+    "tactile",
+    "playful",
+    "crafted",
+    "cozy"
+  ],
+  "criteria": "Distinct from generic 4-square widget grids, instantly readable at 16 px and as an iOS App Icon, works in 1 colour, and feels tactile like real stationery.",
+  "industry": "consumer-app",
+  "nav": [
+    "Stickers",
+    "Widgets",
+    "Download"
+  ],
+  "brand_color": "#E87A5D",
+  "greyscale": false,
+  "designer": "MazeStudio",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Pinned Fold (Final Color)",
+      "symbol": "masters/paperpin-symbol-color.svg",
+      "symbol_on_tile": "masters/paperpin-symbol-color.svg",
+      "tile_color": "#FDF9F1",
+      "lockup": "masters/paperpin-horizontal-color.svg",
+      "lockup_on_dark": "masters/paperpin-horizontal-dark.svg",
+      "idea": "A rounded butter-yellow stationery note pinned by a concentric coral terracotta pushpin with a 45° folded corner.",
+      "rationale": [
+        "Fuses paper, pin, and iOS widget tile into one ownable silhouette",
+        "100/100 vector craft with uniform 12-unit negative-space gaps and a dedicated 16 px small-size cut",
+        "Flat 3-colour palette (#F6D265, #DFB03E, #E87A5D) works equally cleanly in 1-colour espresso (#382D24), black, and reversed white"
+      ]
+    }
+  ],
+  "recommendation": "Pinned Fold — warm, tactile, unmistakable at 16 px and 1024 px, and ready to anchor PaperPin across iOS, web, and stickers.",
+  "next_steps": [
+    "Use paperpin-symbol-app-icon-1024.png if swapping the iOS App Icon",
+    "Drop the symbol/ web-icons into mazestudio.app/paperpin",
+    "Outline the PaperPin wordmark paths in Figma/Illustrator before print"
+  ]
+}
