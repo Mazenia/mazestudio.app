@@ -76,19 +76,20 @@ export const apps: App[] = [
     nameFont: "'Fredoka', sans-serif",
   },
   {
-    // Juego web en español; vive en /quien-fue/ y no tiene pagina de app aparte.
-    slug: 'quien-fue',
-    name: '¿Quién fue?',
+    slug: 'cluepad',
+    name: 'cluepad',
     status: 'live',
-    platforms: 'Web',
+    platforms: 'iPhone · iPad',
     icon: '/img/quien-fue-icon.png',
+    appStoreUrl: 'https://apps.apple.com/app/id6846481795',
     tagline: {
-      en: 'A daily logic mystery: place the suspects and find who did it. In Spanish.',
-      es: 'Un misterio de lógica cada día: coloca a los sospechosos y descubre quién fue.',
-      pt: 'Um mistério de lógica por dia: posicione os suspeitos e descubra quem foi. Em espanhol.',
+      en: 'Daily notebook logic mysteries: place the suspects, crack alibis, and find who did it.',
+      es: 'Misterios de lógica diarios en tu libreta: coloca sospechosos, descifra coartadas y descubre quién fue.',
+      pt: 'Mistérios de lógica diários no seu caderno: posicione suspeitos, decifre álibis e descubra quem foi.',
     },
-    externalUrl: '/quien-fue/',
+    externalUrl: 'https://apps.apple.com/app/id6846481795',
     hover: { bg: '#2B1C3D', ink: '#FFE88A' },
+    nameFont: "'Fredoka', sans-serif",
   },
   {
     slug: 'paperpin',
